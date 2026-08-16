@@ -6,4 +6,4 @@ Welcome to the MOLES wiki! Here you can find helpful guides for:
 
 🏗️ [Other hardware and components](https://github.com/rousseauxgroup-uoft/MOLES-platform/wiki/Other-Hardware-and-Components)
 
-🎓 [Electrochemistry resources]()
+🎓 [Electrochemistry resources](https://github.com/rousseauxgroup-uoft/MOLES-platform/wiki/Electrochemistry-Resources)
