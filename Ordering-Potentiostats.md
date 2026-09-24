@@ -1,4 +1,4 @@
-## Suppliers
+## PCB Manufacturers
 "Turnkey" PCB manufacturers provide an end-to-end service that includes component procurement, fabrication, assembly, and testing. We have successfully ordered potentiostat devices from [Neuronic Works, Inc.](https://neuronicworks.com/) and [Blind Buried Circuits, Inc. ](https://blindburiedcircuits.com/) which are based in North America, but many other PCB manufacturers of varying geographic regions can be easily found by web search. Mass-market PCB manufacturers ([JLCPCB](https://jlcpcb.com/), [PCBWay](https://www.pcbway.com/), etc.) will usually carry a larger stock of electronic components so that part swaps on the board can be minimized. 
 
 ## Board specifications
