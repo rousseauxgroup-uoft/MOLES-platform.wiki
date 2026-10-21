@@ -1,8 +1,8 @@
-## Requirements
+## What You'll Need
 - Installed [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) (free software but requires sign-up)
-- USB to microUSB cable
-- Digital multimeter (at least 0.1 mA and 0.001 V resolution)
-- Resistor (e.g. 100 Ω) - used as a dummy cell during calibration
+- [USB-A to microUSB cable](https://a.co/d/02TIOykx). Make sure the cable you're using supports data transfer in addition to charging.
+- [Digital multimeter, preferably with alligator leads](https://a.co/d/00V70WZv), with at least 0.1 mA and 0.001 V resolution.
+- [Resistor](https://a.co/d/0dlUqCdy), e.g. 100 Ω, used as a dummy cell during calibration. A local electronics hobbyist shop may sell resistors in smaller packs.
 
 ## Flashing Firmware
 1. Launch the STM32CubeProgrammer application.
